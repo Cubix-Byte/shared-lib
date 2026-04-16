@@ -1,0 +1,11 @@
+export const validationFails = 'Validation failed';
+export const serverError = 'Server error';
+export const internalServerError = 'Internal Server error';
+export const success = 'Success';
+export const userNotFound = 'User not found';
+export const postNotFound = 'Post not found';
+export const audioNotFound = 'Audio not found';
+export const productNotFound = 'Product not found';
+export const meetupNotFound = 'Meetup not found';
+export const inappropriateContentDetected = 'Inappropriate Content Detected';
+export const rideart = 'Rideart';

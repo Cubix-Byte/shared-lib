@@ -1,0 +1,104 @@
+// Permission-related enums and constants for the education management system
+
+// Permission resource types
+export const PERMISSION_RESOURCES = {
+  USER: 'USER',
+  ROLE: 'ROLE',
+  PERMISSION: 'PERMISSION',
+  SYSTEM: 'SYSTEM',
+  TENANT: 'TENANT',
+  TEACHER: 'TEACHER',
+  STUDENT: 'STUDENT',
+  PARENT: 'PARENT'
+} as const;
+
+export type PermissionResource = typeof PERMISSION_RESOURCES[keyof typeof PERMISSION_RESOURCES];
+
+// Permission resource array for validation
+export const PERMISSION_RESOURCE_ARRAY = [
+  PERMISSION_RESOURCES.USER,
+  PERMISSION_RESOURCES.ROLE,
+  PERMISSION_RESOURCES.PERMISSION,
+  PERMISSION_RESOURCES.SYSTEM,
+  PERMISSION_RESOURCES.TENANT,
+  PERMISSION_RESOURCES.TEACHER,
+  PERMISSION_RESOURCES.STUDENT,
+  PERMISSION_RESOURCES.PARENT
+] as const;
+
+// Permission action types
+export const PERMISSION_ACTIONS = {
+  CREATE: 'CREATE',
+  READ: 'READ',
+  UPDATE: 'UPDATE',
+  DELETE: 'DELETE',
+  LIST: 'LIST',
+  MANAGE: 'MANAGE'
+} as const;
+
+export type PermissionAction = typeof PERMISSION_ACTIONS[keyof typeof PERMISSION_ACTIONS];
+
+// Permission action array for validation
+export const PERMISSION_ACTION_ARRAY = [
+  PERMISSION_ACTIONS.CREATE,
+  PERMISSION_ACTIONS.READ,
+  PERMISSION_ACTIONS.UPDATE,
+  PERMISSION_ACTIONS.DELETE,
+  PERMISSION_ACTIONS.LIST,
+  PERMISSION_ACTIONS.MANAGE
+] as const;
+
+// Permission constants for different resources
+export const PERMISSIONS = {
+  USER: {
+    CREATE: "USER_CREATE",
+    READ: "USER_READ",
+    UPDATE: "USER_UPDATE",
+    DELETE: "USER_DELETE",
+    LIST: "USER_LIST",
+    MANAGE: "USER_MANAGE",
+  },
+  ROLE: {
+    CREATE: "ROLE_CREATE",
+    READ: "ROLE_READ",
+    UPDATE: "ROLE_UPDATE",
+    DELETE: "ROLE_DELETE",
+    LIST: "ROLE_LIST",
+    MANAGE: "ROLE_MANAGE",
+  },
+  TENANT: {
+    CREATE: "TENANT_CREATE",
+    READ: "TENANT_READ",
+    UPDATE: "TENANT_UPDATE",
+    DELETE: "TENANT_DELETE",
+    LIST: "TENANT_LIST",
+    MANAGE: "TENANT_MANAGE",
+  },
+  TEACHER: {
+    CREATE: "TEACHER_CREATE",
+    READ: "TEACHER_READ",
+    UPDATE: "TEACHER_UPDATE",
+    DELETE: "TEACHER_DELETE",
+    LIST: "TEACHER_LIST",
+    MANAGE: "TEACHER_MANAGE",
+  },
+  STUDENT: {
+    CREATE: "STUDENT_CREATE",
+    READ: "STUDENT_READ",
+    UPDATE: "STUDENT_UPDATE",
+    DELETE: "STUDENT_DELETE",
+    LIST: "STUDENT_LIST",
+    MANAGE: "STUDENT_MANAGE",
+  },
+  PARENT: {
+    CREATE: "PARENT_CREATE",
+    READ: "PARENT_READ",
+    UPDATE: "PARENT_UPDATE",
+    DELETE: "PARENT_DELETE",
+    LIST: "PARENT_LIST",
+    MANAGE: "PARENT_MANAGE",
+  },
+  SYSTEM: {
+    MANAGE: "SYSTEM_MANAGE",
+  },
+} as const;
